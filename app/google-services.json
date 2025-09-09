@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955314796747",
+    "project_id": "abir-job3",
+    "storage_bucket": "abir-job3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955314796747:android:31149c3ad65aa43544034e",
+        "android_client_info": {
+          "package_name": "com.example.abir_job3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChzAMwDHdREzSlPCNtVvb3IMD1VMuBI3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
